@@ -6,6 +6,8 @@
 
   <!-- SEO -->
   <title>Looplab – PLR obsah pro české podnikatele | Brzy spouštíme</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="theme-color" content="#181714" />
   <meta name="description" content="Looplab je PLR marketplace s e-booky, šablonami a AI asistenty pro české a slovenské koučy, marketéry a tvůrce obsahu. Hotové produkty s licencí k prodeji. LITE od 1 990 Kč, PRO od 2 990 Kč.">
   <link rel="canonical" href="https://looplab.cz">
   <meta name="robots" content="index, follow">
@@ -101,14 +103,14 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --red: #bd0000;
-      --red-light: #d60000;
-      --red-dim: rgba(189, 0, 0, 0.15);
-      --bg: #0b0f14;
-      --bg-card: #131a22;
-      --bg-card-border: #1e2a36;
-      --text: #e8edf2;
-      --text-muted: #8a9ab0;
+      --red: #FAD41A;
+      --red-light: #FAD41A;
+      --red-dim: rgba(250, 212, 26, 0.12);
+      --bg: #181714;
+      --bg-card: #211f1b;
+      --bg-card-border: #34312a;
+      --text: #f4f1e8;
+      --text-muted: #a8a296;
       --radius: 10px;
     }
 
@@ -131,7 +133,7 @@
       border-bottom: 1px solid var(--bg-card-border);
       position: sticky;
       top: 0;
-      background: rgba(11, 15, 20, 0.92);
+      background: rgba(24, 23, 20, 0.92);
       backdrop-filter: blur(12px);
       z-index: 10;
     }
@@ -142,9 +144,13 @@
       letter-spacing: -0.03em;
       color: var(--text);
       text-decoration: none;
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 0.5rem;
+      line-height: 1;
     }
 
-    .logo span { color: var(--red-light); }
+    .logo img { display: block; height: 2rem; width: auto; }
 
     .badge-soon {
       font-size: 0.75rem;
@@ -153,7 +159,7 @@
       text-transform: uppercase;
       color: var(--red-light);
       background: var(--red-dim);
-      border: 1px solid rgba(189, 0, 0, 0.3);
+      border: 1px solid rgba(250, 212, 26, 0.3);
       padding: 0.3rem 0.75rem;
       border-radius: 999px;
     }
@@ -226,7 +232,7 @@
       transition: border-color 0.2s;
     }
 
-    .feature-card:hover { border-color: rgba(189, 0, 0, 0.4); }
+    .feature-card:hover { border-color: rgba(250, 212, 26, 0.4); }
 
     .feature-icon {
       font-size: 1.75rem;
@@ -389,8 +395,8 @@
     }
 
     .plan-card.plan-pro {
-      border-color: rgba(189, 0, 0, 0.5);
-      background: linear-gradient(160deg, #131a22, #1e0a0a);
+      border-color: rgba(250, 212, 26, 0.5);
+      background: linear-gradient(160deg, #211f1b, #2a2410);
     }
 
     .plan-name {
@@ -462,7 +468,7 @@
 
   <!-- HEADER -->
   <header>
-    <a href="/" class="logo">Loop<span>lab</span></a>
+    <a href="/" class="logo"><img src="/logo.png" alt="" width="20" height="32">looplab</a>
     <span class="badge-soon">Brzy spouštíme</span>
   </header>
 
